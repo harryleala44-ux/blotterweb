@@ -1,0 +1,250 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Barangay San Juan - Peace and Order Report Form</title>
+
+    <!-- LINK TO EXTERNAL CSS FILE -->
+    <link rel="stylesheet" href="styles.css" />
+
+    <!-- Google Fonts -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Work+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div id="app">
+      <!-- Toast Container -->
+      <div class="toast-container" id="toastContainer"></div>
+
+      <div class="main-wrapper">
+        <!-- ===== MAIN FORM CARD ===== -->
+        <div class="form-card">
+          <input type="hidden" id="recordId" value="" />
+
+          <!-- Date & Time -->
+          <div class="form-row">
+            <label class="field-label">Date :</label>
+            <input type="date" class="field-input input-long" id="caseDate" />
+            <label class="field-label-small">Time :</label>
+            <input type="time" class="field-input input-short" id="caseTime" />
+          </div>
+
+          <!-- Nature of Case -->
+          <div class="form-row">
+            <label class="field-label">Nature of the Case:</label>
+            <input
+              type="text"
+              class="field-input input-full"
+              id="natureCase"
+              placeholder="Enter nature of case"
+            />
+          </div>
+
+          <!-- Complainant / Victim -->
+          <div class="form-row">
+            <label class="field-label">Complainant / Victim:</label>
+            <div class="input-group">
+              <input
+                type="text"
+                class="field-input input-long"
+                id="complainantName"
+                placeholder="Full name"
+              />
+              <label class="field-label-xs">Age:</label>
+              <input
+                type="number"
+                class="field-input input-short"
+                id="victimAge"
+                min="0"
+                max="150"
+                step="1"
+                placeholder="Age"
+              />
+              <label class="field-label-xs">Gender:</label>
+              <select class="field-input input-short" id="victimGender">
+                <option value="">Select</option>
+                <option value="Male">Male</option>
+                <option value="Female">Female</option>
+              </select>
+            </div>
+          </div>
+
+          <!-- Complainant Address -->
+          <div class="form-row">
+            <label class="field-label">Complainant Address:</label>
+            <input
+              type="text"
+              class="field-input input-full"
+              id="compAddress"
+              placeholder="Complete address"
+            />
+          </div>
+
+          <!-- Respondent -->
+          <div class="form-row">
+            <label class="field-label">Respondent:</label>
+            <input
+              type="text"
+              class="field-input input-long"
+              id="respondent"
+              placeholder="Respondent name"
+            />
+          </div>
+
+          <!-- Respondent Address -->
+          <div class="form-row">
+            <label class="field-label">Respondent Address:</label>
+            <input
+              type="text"
+              class="field-input input-full"
+              id="respAddress"
+              placeholder="Complete address"
+            />
+          </div>
+
+          <!-- Narrative -->
+          <div class="form-row-label-only">
+            <label class="field-label">Narrative / Spot Report:</label>
+          </div>
+          <div class="form-row">
+            <textarea
+              class="field-input input-full"
+              id="narrative"
+              rows="10"
+              placeholder="Write detailed narrative report..."
+            ></textarea>
+          </div>
+
+          <!-- Other Remarks -->
+          <div class="form-row">
+            <label class="field-label">Other Remarks:</label>
+            <input
+              type="text"
+              class="field-input input-full"
+              id="remarks"
+              placeholder="Additional remarks"
+            />
+          </div>
+
+          <!-- Complainant -->
+          <div class="form-row">
+            <label class="field-label">Complainant:</label>
+            <input
+              type="text"
+              class="field-input input-med"
+              id="compSign"
+              placeholder="Signature over printed name"
+            />
+          </div>
+
+          <!-- Desk Officer -->
+          <div class="form-row">
+            <label class="field-label">Desk Officer:</label>
+            <input
+              type="text"
+              class="field-input input-med"
+              id="deskOfficer"
+              placeholder="Desk officer name"
+            />
+          </div>
+        </div>
+
+        <!-- ===== SIDEBAR ===== -->
+        <div class="sidebar hide-on-print">
+          <!-- BARANGAY SAN JUAN SEAL -->
+          <div class="sidebar-seal">
+            <img
+              src="https://p16-flow-image-sign.ibyteimg.com/tos-mya-i-uo7y4d541q/f1062db790714fa1ba5b472ce64cee2f.png~tplv-0es2k971ck-image.image?rcl=20260825102729A4BB5839045591499C58&rk3s=8e244e95&rrcfp=935dee89&x-expires=1788229650&x-signature=niIX1%2Fpkt577h9acCKuCmfbShF0%3D"
+              alt="Barangay San Juan Official Seal"
+              class="seal-img"
+              onerror="
+                this.style.display = 'none';
+                this.nextElementSibling.style.display = 'block';
+              "
+            />
+            <div class="seal-fallback" style="display: none">
+              <span>BARANGAY</span>
+              <span>SAN JUAN</span>
+            </div>
+          </div>
+
+          <!-- LOVE AND UNITY 3 (NO BORDER) -->
+          <div class="sidebar-motto">
+            <img
+              src="https://p16-flow-image-sign.ibyteimg.com/tos-mya-i-uo7y4d541q/31f4e7a004be447b9a480852ca8d3a56.jpg~tplv-0es2k971ck-image.image?rcl=20260825102729A4BB5839045591499C58&rk3s=8e244e95&rrcfp=935dee89&x-expires=1788229650&x-signature=0MjKE%2FbrkCep5iFCvQiqC40HICo%3D"
+              alt="Love and Unity 3"
+              class="motto-img"
+              onerror="
+                this.style.display = 'none';
+                this.nextElementSibling.style.display = 'block';
+              "
+            />
+            <div class="motto-fallback" style="display: none">
+              Love and Unity 3
+            </div>
+          </div>
+
+          <!-- Buttons -->
+          <div class="button-panel">
+            <button class="btn" id="btnNew">NEW RECORD</button>
+            <button class="btn" id="btnSave">SAVE RECORD</button>
+            <button class="btn" id="btnSearch">SEARCH RECORD</button>
+            <button class="btn" id="btnPreview">PREVIEW REPORT</button>
+            <button class="btn" id="btnPrint">PRINT REPORT</button>
+          </div>
+
+          <div class="record-count" id="recordCount">0 records saved</div>
+        </div>
+      </div>
+
+      <!-- ===== SEARCH MODAL ===== -->
+      <div class="modal-overlay" id="searchModal">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h3>Search Records</h3>
+            <button class="modal-close" data-close="searchModal">
+              &times;
+            </button>
+          </div>
+          <div class="modal-body">
+            <div class="search-bar">
+              <input
+                type="text"
+                id="searchInput"
+                placeholder="Search by name, case nature, or date..."
+              />
+              <button class="btn btn-secondary" id="btnDoSearch">Search</button>
+            </div>
+            <div id="searchResults"></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ===== PREVIEW MODAL ===== -->
+      <div class="modal-overlay" id="previewModal">
+        <div class="modal-content modal-large">
+          <div class="modal-header hide-on-print">
+            <h3>Report Preview</h3>
+            <div class="modal-header-actions">
+              <button class="btn btn-small-inline" id="btnPrintFromPreview">
+                Print
+              </button>
+              <button class="modal-close" data-close="previewModal">
+                &times;
+              </button>
+            </div>
+          </div>
+          <div class="modal-body-no-padding">
+            <div class="preview-report" id="previewContent"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- LINK TO EXTERNAL JS FILE -->
+    <script src="script.js"></script>
+  </body>
+</html>

@@ -1,0 +1,785 @@
+/* ============================================================
+   BARANGAY SAN JUAN - PEACE AND ORDER REPORT FORM
+   styles.css
+   ============================================================ */
+
+:root {
+  --bg: #f6fbf9;
+  --card: #ffffff;
+  --text: #0f172a;
+  --muted: #64748b;
+  --accent: #0d9488;
+  --accent-soft: rgba(13, 148, 136, 0.14);
+  --accent2: #c4693d;
+  --accent2-soft: rgba(196, 105, 61, 0.14);
+  --border: rgba(15, 23, 42, 0.07);
+}
+
+* {
+  font-family: "Work Sans", sans-serif;
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #e6f2f8;
+}
+
+#app {
+  background: transparent;
+  padding: 20px;
+  position: relative;
+  min-height: 100vh;
+}
+
+/* ============================================================
+   MAIN LAYOUT
+   ============================================================ */
+
+.main-wrapper {
+  display: flex;
+  gap: 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+  flex-wrap: wrap;
+}
+
+/* ============================================================
+   FORM CARD
+   ============================================================ */
+
+.form-card {
+  flex: 1;
+  min-width: 600px;
+  background: linear-gradient(to right, #00a8b5, #e0e8ed);
+  border: 2px solid #333;
+  border-radius: 8px;
+  box-shadow: 3px 3px 8px rgba(0, 0, 0, 0.2);
+  padding: 25px;
+}
+
+.form-row {
+  display: flex;
+  align-items: center;
+  margin-bottom: 15px;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.form-row-label-only {
+  margin-bottom: 8px;
+}
+
+.field-label {
+  min-width: 160px;
+  font-weight: 700;
+  color: #002f33;
+  font-size: 14px;
+  flex-shrink: 0;
+}
+
+.field-label-small {
+  min-width: 60px;
+  font-weight: 700;
+  color: #002f33;
+  font-size: 14px;
+  flex-shrink: 0;
+}
+
+.field-label-xs {
+  min-width: 40px;
+  font-weight: 700;
+  color: #002f33;
+  font-size: 14px;
+  flex-shrink: 0;
+}
+
+.input-group {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  flex: 1;
+  flex-wrap: wrap;
+}
+
+/* ============================================================
+   INPUT FIELDS
+   ============================================================ */
+
+.field-input {
+  padding: 6px 8px;
+  border: 1px solid #333;
+  border-radius: 3px;
+  background: #fff;
+  font-size: 14px;
+  color: #0f172a;
+  width: 100%;
+}
+
+.field-input:focus {
+  outline: 2px solid var(--accent);
+  outline-offset: 0;
+  border-color: var(--accent);
+}
+
+.input-short {
+  width: 80px;
+  max-width: 80px;
+}
+
+.input-med {
+  width: 180px;
+  max-width: 180px;
+}
+
+.input-long {
+  flex: 1;
+  min-width: 200px;
+}
+
+.input-full {
+  width: 100%;
+}
+
+select.field-input {
+  appearance: auto;
+  cursor: pointer;
+}
+
+textarea.field-input {
+  min-height: 200px;
+  resize: vertical;
+}
+
+/* ============================================================
+   SIDEBAR
+   ============================================================ */
+
+.sidebar {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  align-items: center;
+}
+
+/* --- Barangay Seal --- */
+.sidebar-seal {
+  width: 180px;
+  height: 180px;
+  background: #fff;
+  border: 2px solid #333;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+  flex-direction: column;
+}
+
+.seal-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.seal-fallback {
+  text-align: center;
+  color: #0d6b4f;
+  font-weight: 700;
+  padding: 10px;
+  font-size: 12px;
+  display: flex;
+  flex-direction: column;
+}
+
+.seal-fallback span:first-child {
+  font-size: 14px;
+  margin-bottom: 4px;
+}
+
+.seal-fallback span:last-child {
+  font-size: 16px;
+}
+
+/* --- Love and Unity Motto (NO BORDER) --- */
+.sidebar-motto {
+  width: 180px;
+  border: none;
+  border-radius: 6px;
+  overflow: hidden;
+  background: transparent;
+}
+
+.motto-img {
+  width: 100%;
+  display: block;
+}
+
+.motto-fallback {
+  text-align: center;
+  padding: 10px;
+  color: #22a022;
+  font-weight: 700;
+}
+
+/* ============================================================
+   BUTTONS
+   ============================================================ */
+
+.button-panel {
+  background: linear-gradient(to bottom, #4ecdc4, #008080);
+  border: 2px solid #333;
+  border-radius: 8px;
+  padding: 15px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  width: 180px;
+}
+
+.btn {
+  background: linear-gradient(to bottom, #4cd94c, #008000);
+  color: #fff;
+  font-weight: 700;
+  border: 2px solid #004d00;
+  border-radius: 6px;
+  padding: 12px 8px;
+  font-size: 15px;
+  cursor: pointer;
+  box-shadow: inset 0 -2px 2px rgba(0, 0, 0, 0.2);
+  text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.3);
+  transition: all 0.15s;
+  width: 100%;
+}
+
+.btn:hover {
+  background: linear-gradient(to bottom, #66e666, #009900);
+  transform: translateY(-1px);
+}
+
+.btn:active {
+  box-shadow: inset 0 2px 2px rgba(0, 0, 0, 0.3);
+  transform: translateY(0);
+}
+
+.btn-secondary {
+  background: linear-gradient(to bottom, #5b9bd5, #2e5d8a);
+  border-color: #1a3a52;
+  width: auto;
+  padding: 10px 20px;
+  white-space: nowrap;
+}
+
+.btn-secondary:hover {
+  background: linear-gradient(to bottom, #7ab3e0, #3a75a8);
+}
+
+.btn-small {
+  padding: 4px 10px;
+  font-size: 12px;
+  border-radius: 4px;
+  width: auto;
+  font-weight: 600;
+}
+
+.btn-small-inline {
+  width: auto;
+  padding: 8px 16px;
+  font-size: 13px;
+}
+
+.btn-load {
+  background: var(--accent-soft);
+  color: var(--accent);
+  border-color: var(--accent);
+}
+
+.btn-delete {
+  background: #fef2f2;
+  color: #dc2626;
+  border-color: #fecaca;
+}
+
+/* ============================================================
+   MODALS
+   ============================================================ */
+
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.5);
+  display: none;
+  align-items: flex-start;
+  justify-content: center;
+  z-index: 1000;
+  padding: 40px 20px;
+  overflow-y: auto;
+}
+
+.modal-overlay.is-open {
+  display: flex;
+}
+
+.modal-content {
+  background: #fff;
+  border-radius: 10px;
+  width: 100%;
+  max-width: 800px;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.3);
+  border: 2px solid #333;
+}
+
+.modal-large {
+  max-width: 850px;
+}
+
+.modal-header {
+  background: linear-gradient(to right, #00a8b5, #008080);
+  color: #fff;
+  padding: 16px 20px;
+  border-radius: 8px 8px 0 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.modal-header h3 {
+  margin: 0;
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.modal-header-actions {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+.modal-close {
+  background: rgba(255, 255, 255, 0.2);
+  border: none;
+  color: #fff;
+  font-size: 24px;
+  cursor: pointer;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  line-height: 1;
+}
+
+.modal-close:hover {
+  background: rgba(255, 255, 255, 0.3);
+}
+
+.modal-body {
+  padding: 20px;
+  max-height: 600px;
+  overflow-y: auto;
+}
+
+.modal-body-no-padding {
+  padding: 0;
+}
+
+/* ============================================================
+   SEARCH
+   ============================================================ */
+
+.search-bar {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 16px;
+  flex-wrap: wrap;
+}
+
+.search-bar input {
+  flex: 1;
+  min-width: 200px;
+  padding: 10px 12px;
+  border: 2px solid var(--accent);
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+.record-item {
+  border: 1px solid #e0e0e0;
+  border-radius: 6px;
+  padding: 12px;
+  margin-bottom: 10px;
+  background: #fafafa;
+  transition: all 0.15s;
+}
+
+.record-item:hover {
+  background: var(--accent-soft);
+  border-color: var(--accent);
+}
+
+.record-item-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 6px;
+}
+
+.record-item-title {
+  font-weight: 700;
+  color: var(--text);
+}
+
+.record-item-date {
+  font-size: 12px;
+  color: var(--muted);
+}
+
+.record-item-meta {
+  font-size: 13px;
+  color: #475569;
+}
+
+.record-item-actions {
+  display: flex;
+  gap: 8px;
+  margin-top: 10px;
+}
+
+.empty-state {
+  text-align: center;
+  padding: 40px;
+  color: var(--muted);
+  font-style: italic;
+}
+
+/* ============================================================
+   PREVIEW REPORT
+   ============================================================ */
+
+.preview-report {
+  background: #fff;
+  padding: 30px;
+}
+
+.preview-header {
+  text-align: center;
+  border-bottom: 3px double #333;
+  padding-bottom: 15px;
+  margin-bottom: 20px;
+}
+
+.preview-header-seal {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  margin: 0 auto 10px auto;
+  display: block;
+  object-fit: cover;
+}
+
+.preview-header h2 {
+  margin: 0 0 5px 0;
+  color: #0d6b4f;
+  font-size: 22px;
+}
+
+.preview-header p {
+  margin: 2px 0;
+  font-size: 13px;
+  color: #475569;
+}
+
+.preview-title {
+  text-align: center;
+  font-size: 18px;
+  font-weight: 700;
+  margin: 15px 0 20px 0;
+  text-decoration: underline;
+  color: var(--text);
+}
+
+.preview-row {
+  display: flex;
+  margin-bottom: 10px;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.preview-label {
+  font-weight: 700;
+  min-width: 180px;
+  color: var(--text);
+  flex-shrink: 0;
+}
+
+.preview-value {
+  flex: 1;
+  border-bottom: 1px solid #ccc;
+  padding-left: 5px;
+  color: #334155;
+  word-break: break-word;
+}
+
+.preview-narrative {
+  margin-top: 15px;
+}
+
+.preview-narrative-label {
+  font-weight: 700;
+  margin-bottom: 8px;
+  color: var(--text);
+}
+
+.preview-narrative-text {
+  border: 1px solid #ccc;
+  padding: 12px;
+  min-height: 120px;
+  white-space: pre-wrap;
+  background: #fafafa;
+  font-size: 14px;
+  line-height: 1.7;
+  color: #334155;
+}
+
+.preview-signatures {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 50px;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.preview-signature-block {
+  text-align: center;
+  min-width: 200px;
+  flex: 1;
+}
+
+.preview-signature-line {
+  border-bottom: 1px solid #333;
+  margin-bottom: 5px;
+  min-height: 30px;
+}
+
+.preview-signature-name {
+  font-weight: 700;
+  font-size: 14px;
+}
+
+.preview-signature-role {
+  font-size: 12px;
+  color: var(--muted);
+}
+
+.preview-footer {
+  text-align: center;
+  margin-top: 40px;
+  font-size: 11px;
+  color: #94a3b8;
+}
+
+/* ============================================================
+   TOAST NOTIFICATIONS
+   ============================================================ */
+
+.toast-container {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  z-index: 2000;
+  pointer-events: none;
+}
+
+.toast {
+  padding: 14px 20px;
+  border-radius: 8px;
+  font-weight: 600;
+  font-size: 14px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  transform: translateX(120%);
+  transition: transform 0.3s ease;
+  margin-bottom: 8px;
+  pointer-events: auto;
+}
+
+.toast.is-visible {
+  transform: translateX(0);
+}
+
+.toast-success {
+  background: #ecfdf5;
+  color: #059669;
+  border: 1px solid #a7f3d0;
+}
+
+.toast-error {
+  background: #fef2f2;
+  color: #dc2626;
+  border: 1px solid #fecaca;
+}
+
+.toast-info {
+  background: #eff6ff;
+  color: #1d4ed8;
+  border: 1px solid #bfdbfe;
+}
+
+/* ============================================================
+   MISC
+   ============================================================ */
+
+.record-count {
+  text-align: center;
+  font-size: 12px;
+  color: #004d40;
+  margin-top: 8px;
+  font-weight: 600;
+}
+
+.hide-on-print {
+  display: block;
+}
+
+/* ============================================================
+   PRINT STYLES - MALINIS NA REPORT LANG ANG LALABAS
+   ============================================================ */
+
+@media print {
+  /* Itago ang LAHAT ng hindi kailangan */
+  .main-wrapper,
+  .sidebar,
+  .form-card,
+  .button-panel,
+  .toast-container,
+  .record-count,
+  .modal-header,
+  .modal-close,
+  .modal-header-actions,
+  #searchModal,
+  .hide-on-print {
+    display: none !important;
+  }
+
+  /* Page setup - A4 na may tamang margins */
+  @page {
+    size: A4;
+    margin: 15mm 15mm 15mm 15mm;
+  }
+
+  /* I-reset ang buong page */
+  html,
+  body {
+    background: #fff !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+
+  #app {
+    padding: 0 !important;
+    margin: 0 !important;
+    min-height: auto !important;
+  }
+
+  /* Modal overlay - gawing full page, walang dark background */
+  .modal-overlay {
+    position: static !important;
+    display: block !important;
+    background: transparent !important;
+    padding: 0 !important;
+    margin: 0 !important;
+    overflow: visible !important;
+  }
+
+  /* Modal content - tanggalin ang border at shadow */
+  .modal-content {
+    border: none !important;
+    box-shadow: none !important;
+    max-width: 100% !important;
+    margin: 0 !important;
+    border-radius: 0 !important;
+  }
+
+  .modal-body-no-padding {
+    padding: 0 !important;
+    max-height: none !important;
+    overflow: visible !important;
+  }
+
+  /* Preview report - malinis na output */
+  .preview-report {
+    box-shadow: none !important;
+    border: none !important;
+    padding: 0 !important;
+    margin: 0 !important;
+    background: #fff !important;
+  }
+
+  /* I-adjust ang font sizes para sakto sa papel */
+  .preview-header-seal {
+    width: 60px !important;
+    height: 60px !important;
+  }
+
+  .preview-header h2 {
+    font-size: 18px !important;
+  }
+
+  .preview-title {
+    font-size: 16px !important;
+  }
+
+  .preview-row,
+  .preview-label,
+  .preview-value,
+  .preview-narrative-text,
+  .preview-signature-name,
+  .preview-signature-role {
+    font-size: 12px !important;
+  }
+
+  .preview-narrative-text {
+    min-height: 80px !important;
+  }
+
+  .preview-signatures {
+    margin-top: 30px !important;
+  }
+
+  .preview-footer {
+    font-size: 9px !important;
+    margin-top: 20px !important;
+  }
+}
+
+/* ============================================================
+   RESPONSIVE
+   ============================================================ */
+
+@media (max-width: 900px) {
+  .main-wrapper {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .form-card {
+    min-width: 100%;
+    width: 100%;
+  }
+
+  .sidebar {
+    width: 100%;
+  }
+
+  .button-panel {
+    width: 100%;
+    max-width: 400px;
+  }
+}
